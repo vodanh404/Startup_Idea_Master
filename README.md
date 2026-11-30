@@ -1,1 +1,1 @@
-# App-nh-gi-t-ng-kh-i-nghi-p
+# Startup Idea master
